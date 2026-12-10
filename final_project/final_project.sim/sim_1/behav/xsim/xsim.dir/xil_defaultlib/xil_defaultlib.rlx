@@ -1,0 +1,10 @@
+0.7
+2020.2
+Nov 14 2025
+19:37:27
+C:/Users/sirpa/Documents/College/ece230L/ECE230L_Final_Stopwatch_Timer/final_project/final_project.sim/sim_1/behav/xsim/glbl.v,1756381829,verilog,,,,glbl,,,,,,,,
+C:/Users/sirpa/Documents/College/ece230L/ECE230L_Final_Stopwatch_Timer/main/seven_segment_inf.v,1796856350,verilog,,C:/Users/sirpa/Documents/College/ece230L/ECE230L_Final_Stopwatch_Timer/main/stopwatch.v,,seven_segment_inf,,,../../../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/sirpa/Documents/College/ece230L/ECE230L_Final_Stopwatch_Timer/main/stopwatch.v,1796861373,verilog,,C:/Users/sirpa/Documents/College/ece230L/ECE230L_Final_Stopwatch_Timer/main/timer.v,,stopwatch,,,../../../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/sirpa/Documents/College/ece230L/ECE230L_Final_Stopwatch_Timer/main/test.v,1796856350,verilog,,,,test,,,../../../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/sirpa/Documents/College/ece230L/ECE230L_Final_Stopwatch_Timer/main/timer.v,1796861392,verilog,,C:/Users/sirpa/Documents/College/ece230L/ECE230L_Final_Stopwatch_Timer/main/top.v,,timer,,,../../../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/sirpa/Documents/College/ece230L/ECE230L_Final_Stopwatch_Timer/main/top.v,1796861409,verilog,,C:/Users/sirpa/Documents/College/ece230L/ECE230L_Final_Stopwatch_Timer/main/test.v,,top,,,../../../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
