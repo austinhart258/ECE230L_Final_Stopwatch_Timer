@@ -9,11 +9,25 @@ Completed static elaboration
 Starting simulation data flow analysis
 WARNING: [XSIM 43-4099] "C:/Users/sirpa/Documents/College/ece230L/ECE230L_Final_Stopwatch_Timer/main/top.v" Line 1. Module top doesn't have a timescale but at least one module in design has a timescale.
 WARNING: [XSIM 43-4099] "C:/Users/sirpa/Documents/College/ece230L/ECE230L_Final_Stopwatch_Timer/main/seven_segment_inf.v" Line 1. Module seven_segment_inf doesn't have a timescale but at least one module in design has a timescale.
-WARNING: [XSIM 43-4099] "C:/Users/sirpa/Documents/College/ece230L/ECE230L_Final_Stopwatch_Timer/main/stopwatch.v" Line 5. Module stopwatch doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/sirpa/Documents/College/ece230L/ECE230L_Final_Stopwatch_Timer/main/stopwatch.v" Line 34. Module stopwatch doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/sirpa/Documents/College/ece230L/ECE230L_Final_Stopwatch_Timer/main/stopwatch.v" Line 6. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/sirpa/Documents/College/ece230L/ECE230L_Final_Stopwatch_Timer/main/stopwatch.v" Line 6. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/sirpa/Documents/College/ece230L/ECE230L_Final_Stopwatch_Timer/main/stopwatch.v" Line 6. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/sirpa/Documents/College/ece230L/ECE230L_Final_Stopwatch_Timer/main/stopwatch.v" Line 6. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/sirpa/Documents/College/ece230L/ECE230L_Final_Stopwatch_Timer/main/stopwatch.v" Line 6. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/sirpa/Documents/College/ece230L/ECE230L_Final_Stopwatch_Timer/main/stopwatch.v" Line 6. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/sirpa/Documents/College/ece230L/ECE230L_Final_Stopwatch_Timer/main/stopwatch.v" Line 18. Module d_ff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/sirpa/Documents/College/ece230L/ECE230L_Final_Stopwatch_Timer/main/stopwatch.v" Line 18. Module d_ff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/sirpa/Documents/College/ece230L/ECE230L_Final_Stopwatch_Timer/main/stopwatch.v" Line 18. Module d_ff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/sirpa/Documents/College/ece230L/ECE230L_Final_Stopwatch_Timer/main/stopwatch.v" Line 18. Module d_ff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/sirpa/Documents/College/ece230L/ECE230L_Final_Stopwatch_Timer/main/stopwatch.v" Line 18. Module d_ff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/sirpa/Documents/College/ece230L/ECE230L_Final_Stopwatch_Timer/main/stopwatch.v" Line 18. Module d_ff doesn't have a timescale but at least one module in design has a timescale.
 WARNING: [XSIM 43-4099] "C:/Users/sirpa/Documents/College/ece230L/ECE230L_Final_Stopwatch_Timer/main/timer.v" Line 7. Module timer doesn't have a timescale but at least one module in design has a timescale.
 Completed simulation data flow analysis
 Time Resolution for simulation is 1ps
 Compiling module xil_defaultlib.seven_segment_inf
+Compiling module xil_defaultlib.full_adder
+Compiling module xil_defaultlib.d_ff
 Compiling module xil_defaultlib.stopwatch
 Compiling module xil_defaultlib.timer
 Compiling module xil_defaultlib.top
