@@ -1,7 +1,7 @@
 # Dylan Goodell
 
 ## Summary
-A stopwatch and a timer for the Basys3 board written in Verilog. Switches pick the mode, run/pause/load, and the count shows on the seven-segment display and LEDs. No `+` or `-` operators are used. Everything is built from D flip-flops, full adders, muxes and gates.
+A stopwatch and a timer for the Basys3 board written in Verilog. Switches pick the mode, run/pause/load, and the count shows on the seven-segment display and LEDs. No `+` or `-` operators are used. Everything is built from D flip-flops, full adders, muxes, and gates.
 
 ## Learned
 - Building counters from flip-flops, gates, and full adders instead of `+` and `-`.
@@ -10,13 +10,13 @@ A stopwatch and a timer for the Basys3 board written in Verilog. Switches pick t
 - Asynchronous vs. synchronous reset.
 
 ## Explanation of Logic
-**d_ff:** Stores one bit. It copies `d` on the clock edge, and `reset` clears it right away.
+**d_ff:** Stores one bit. It copies `d` on the clock edge and `reset` clears it right away. Copied from previous projects.
 
-**full_adder:** Adds three bits and gives a sum and a carry.
+**full_adder:** Adds three bits and gives a sum and a carry. Copied from previous projects.
 
-**stopwatch:** Six full adders add `en` to the state, so `en = 1` counts up and `en = 0` holds. At 59 a mux loads 0 to wrap. Six `d_ff`s store the count.
+**stopwatch:** Six full adders add `en` to the state so `en = 1` counts up and `en = 0` holds. At 59 a mux loads 0 to wrap back around. Six `d_ff`s store the count.
 
-**timer:** Each bit flips when all lower bits are 0, which counts down using XORs. It stops at 0. Muxes pick `load_value` if `load = 1` otherwise count or hold. Six `d_ff`s store the count.
+**timer:** Each bit flips when all lower bits are 0 which counts down using XORs. It stops at 0. Muxes pick `load_value` if `load = 1` otherwise count or hold. Six `d_ff`s store the count.
 
 **top:** `sw[0]` picks stopwatch or timer and `sw[1]` runs or pauses the selected one. `sw[2]` loads `load_value` into the timer. A mux sends the selected count to the display.
 
