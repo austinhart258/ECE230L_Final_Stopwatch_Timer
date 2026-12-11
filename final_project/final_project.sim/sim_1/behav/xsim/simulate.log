@@ -1,0 +1,40 @@
+Time resolution is 1 ps
+Stopwatch/Timer Frequency set to 100MHz
+Test1: System Reset
+T=8 ns ns | mode=0 run=0 load=0 | SW=0 | SW_CNT=0 | TM_CNT=0
+Test 1: Passed!
+Test2: Stopwatch run: Run for 8 cycles
+T=18 ns ns | mode=0 run=0 load=0 | SW=0 | SW_CNT=0 | TM_CNT=0
+T=34 ns ns | mode=0 run=1 load=0 | SW=0 | SW_CNT=8 | TM_CNT=0
+Test 2: Passed!
+Test3: Stopwatch pause: Pause for 5 cycles
+T=44 ns ns | mode=0 run=1 load=0 | SW=0 | SW_CNT=8 | TM_CNT=0
+T=54 ns ns | mode=0 run=0 load=0 | SW=0 | SW_CNT=8 | TM_CNT=0
+Test3: Passed!
+Test4: Stopwatch resume: Run for 5 cycles
+T=64 ns ns | mode=0 run=0 load=0 | SW=0 | SW_CNT=8 | TM_CNT=0
+T=74 ns ns | mode=0 run=1 load=0 | SW=0 | SW_CNT=13 | TM_CNT=0
+Test4: Passed!
+Test5: Stopwatch wrap: Run for 60 cycles
+T=84 ns ns | mode=0 run=1 load=0 | SW=0 | SW_CNT=13 | TM_CNT=0
+T=204 ns ns | mode=0 run=1 load=0 | SW=0 | SW_CNT=13 | TM_CNT=0
+Test5: Passed!
+Test6: Timer load: Load value 10 into counter
+T=214 ns ns | mode=0 run=1 load=0 | SW=0 | SW_CNT=13 | TM_CNT=0
+T=214 ns ns | mode=1 run=0 load=1 | SW=10 | SW_CNT=13 | TM_CNT=0
+T=222 ns ns | mode=1 run=0 load=0 | SW=10 | SW_CNT=13 | TM_CNT=10
+Test6: Passed!
+Test7: Timer countdown: Run for 5 cycles
+T=232 ns ns | mode=1 run=0 load=0 | SW=10 | SW_CNT=13 | TM_CNT=10
+T=242 ns ns | mode=1 run=1 load=0 | SW=10 | SW_CNT=13 | TM_CNT=5
+Test7: Passed!
+Test8: Timer hold at zero after finishing countdown: Run for 20 cycles
+T=252 ns ns | mode=1 run=1 load=0 | SW=10 | SW_CNT=13 | TM_CNT=5
+T=292 ns ns | mode=1 run=1 load=0 | SW=10 | SW_CNT=13 | TM_CNT=0
+Test8: Passed!
+Test9: Mode switch to Stopwatch: Run for 5 cycles
+T=302 ns ns | mode=1 run=1 load=0 | SW=10 | SW_CNT=13 | TM_CNT=0
+T=312 ns ns | mode=0 run=1 load=0 | SW=10 | SW_CNT=18 | TM_CNT=0
+Test9:  Passed!
+All Testcases Passed! Testcases Passed =          9/9
+$finish called at time : 312 ns : File "C:/Users/sirpa/Documents/College/ece230L/ECE230L_Final_Stopwatch_Timer/main/test.v" Line 262

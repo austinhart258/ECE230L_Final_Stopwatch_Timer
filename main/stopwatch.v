@@ -1,32 +1,5 @@
 //Stopwatch: Modulo 60 up counter
 //Asynchronous reset
-module full_adder(
-    input A,
-    input B,
-    input Cin,
-    output Y,
-    output Cout
-);
-    assign Y = A ^ B ^ Cin;
-    assign Cout = (A & B) | (A & Cin) | (B & Cin);
-endmodule
-
-module d_ff(
-    input clk,
-    input reset,
-    input d,
-    output reg q
-);
-    initial q = 1'b0;
-
-    always @(posedge clk, posedge reset) begin
-        if (reset)
-            q <= 1'b0;
-        else
-            q <= d;
-    end
-endmodule
-
 module stopwatch(
     input clk,
     input rst,
@@ -46,10 +19,10 @@ module stopwatch(
     full_adder fa4 (.A(state[4]), .B(1'b0), .Cin(carry[3]), .Y(sum[4]), .Cout(carry[4]));
     full_adder fa5 (.A(state[5]), .B(1'b0), .Cin(carry[4]), .Y(sum[5]), .Cout(carry[5]));
 
-//Wraps around once it gets to the end state.
+//Wraps around once it gets to the end state
     wire wrap = en & state[5] & state[4] & state[3] & ~state[2] & state[1] & state[0];
 
-//If not wrapped next_state keeps the suma
+//If not wrapped next_state keeps the sum
     assign next_state = wrap ? 6'b000000 : sum;
 
 //D_ff is the state holders    

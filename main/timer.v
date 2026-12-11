@@ -1,20 +1,16 @@
 // Timer: down-counter with synchronous load
-// Priority: rst > load > en
-// - rst  : asynchronous reset to 0
-// - load : synchronously load load_value
-// - en   : count down each clock edge; pause when 0
-// - stops (holds) at 0 and does not wrap around
 module timer(
     input clk,
-    input rst,                  // async reset (active high)
+    input rst,                  // async reset
     input en,                   // 1 = run, 0 = pause
     input load,                 // 1 = load "load_value" on next clock edge
     input [5:0] load_value,     // value to count down from
-    output reg [5:0] state      // current timer value
+    output [5:0] state          // current timer value
 );
 
-    // Down-counter via toggle pattern (no subtractor needed):
-    // bit i toggles when all lower bits are 0.
+    wire [5:0] next_state;
+
+    // Down-counter via toggle
     wire [5:0] dec;
     assign dec[0] = ~state[0];
     assign dec[1] = state[1] ^ ~state[0];
@@ -25,15 +21,16 @@ module timer(
 
     wire at_zero = (state == 6'd0);
 
-    // Nested muxes set the priorities: load > en (and stay at 0)
-    wire [5:0] run_state  = (en && !at_zero) ? dec : state;
-    wire [5:0] next_state = load ? load_value : run_state;
+    // Nested muxes set the priorities: load > en
+    wire [5:0] run_state = (en & ~at_zero) ? dec : state;
+    assign next_state = load ? load_value : run_state;
 
-    always @(posedge clk, posedge rst) begin
-        if (rst)
-            state <= 6'd0;
-        else
-            state <= next_state;
-    end
+    // State register: six D flip-flops
+    d_ff ff0 (.clk(clk), .reset(rst), .d(next_state[0]), .q(state[0]));
+    d_ff ff1 (.clk(clk), .reset(rst), .d(next_state[1]), .q(state[1]));
+    d_ff ff2 (.clk(clk), .reset(rst), .d(next_state[2]), .q(state[2]));
+    d_ff ff3 (.clk(clk), .reset(rst), .d(next_state[3]), .q(state[3]));
+    d_ff ff4 (.clk(clk), .reset(rst), .d(next_state[4]), .q(state[4]));
+    d_ff ff5 (.clk(clk), .reset(rst), .d(next_state[5]), .q(state[5]));
 
 endmodule

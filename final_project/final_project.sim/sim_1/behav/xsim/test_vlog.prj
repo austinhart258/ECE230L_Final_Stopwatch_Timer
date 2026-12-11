@@ -1,5 +1,7 @@
 # compile verilog/system verilog design source files
 verilog xil_defaultlib  --include "../../../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
+"../../../../../main/d_ff.v" \
+"../../../../../main/full_adder.v" \
 "../../../../../main/seven_segment_inf.v" \
 "../../../../../main/stopwatch.v" \
 "../../../../../main/timer.v" \
